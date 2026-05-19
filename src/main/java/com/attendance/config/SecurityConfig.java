@@ -1,0 +1,4 @@
+package com.attendance.config;
+
+public class SecurityConfig {
+}
